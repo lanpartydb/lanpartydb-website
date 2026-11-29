@@ -28,7 +28,7 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/lanpartydb/website"
+Repository = "https://github.com/lanpartydb/lanpartydb-website"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14"]
